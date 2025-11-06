@@ -1,1 +1,2 @@
 # originalnoenazvaniedlarabotisgit
+print "Hello world!"
